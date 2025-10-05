@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0. はじめに | KIKAGAKU（模倣）</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="course-detail.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo"><a href="index.html">KIKAGAKU</a></h1>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html#courses">コース一覧</a></li>
+                    <li><a href="login.html" class="btn-login">ログイン</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="course-main-content container">
+        
+        <aside class="sidebar">
+            <h2>0. はじめに</h2>
+            <ul class="lesson-list">
+                <li class="lesson-item completed">
+                    <span class="status">✅</span>
+                    <a href="#">0-1. KIKAGAKUへようこそ</a>
+                </li>
+                <li class="lesson-item current">
+                    <span class="status">▶</span>
+                    <a href="#">0-2. 学習を始めるための環境準備</a>
+                </li>
+                <li class="lesson-item">
+                    <span class="status">〇</span>
+                    <a href="#">0-3. 次のステップへ</a>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="lecture-content">
+            <h1 class="lecture-title">0-2. 学習を始めるための環境準備</h1>
+            
+            <div class="video-container">
+                <div class="video-placeholder">
+                    動画埋め込みエリア（準備動画を想定）
+                </div>
+            </div>
+
+            <section class="lecture-text">
+                <h3>このレッスンで学ぶこと</h3>
+                <p>本レッスンでは、KIKAGAKUでAI学習をスムーズに進めるために必要な開発環境（主にGoogle ColabやVS Code）の準備手順を解説します。</p>
+                
+                <h3>1. 実行環境の選定</h3>
+                <p>主に2つの環境があります。初めての方はクラウドベースの **Google Colaboratory** をお勧めします。</p>
+                
+                <h4>Google Colaboratory (推奨)</h4>
+                <ul>
+                    <li>**メリット:** インストール不要、GPU利用可能、すぐに始められる。</li>
+                    <li>**デメリット:** セッションの制限がある。</li>
+                </ul>
+                
+                <h4>ローカル環境 (上級者向け)</h4>
+                <p>Pythonやライブラリを直接PCにインストールする方法です。VS Codeを使用します。</p>
+                
+                <p class="callout">💡 **次のアクション:** Google Colabを開き、新しいノートブックを作成してみましょう。</p>
+            </section>
+
+            <div class="navigation-buttons">
+                <a href="#" class="btn btn-secondary disabled">← 前のレッスン</a>
+                <a href="#" id="complete-lesson-btn" class="btn btn-primary">レッスンを完了する →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; KIKAGAKU 2025 (Mockup), All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">About</a> | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="course-detail.js"></script> 
+</body>
+</html>

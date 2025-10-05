@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ログイン | KIKAGAKU（模倣）</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="login-body">
+
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo"><a href="index.html">KIKAGAKU</a></h1>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html#courses">コース一覧</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="login-container">
+        <div class="login-box">
+            <h2>ログイン</h2>
+            <form action="#" method="POST" id="login-form">
+                
+                <div class="form-group">
+                    <label for="email">メールアドレス</label>
+                    <input type="email" id="email" name="email" required placeholder="your@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">パスワード</label>
+                    <input type="password" id="password" name="password" required placeholder="パスワードを入力">
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-full-width">ログイン</button>
+                
+                <div class="login-footer">
+                    <a href="#">パスワードを忘れた方</a>
+                    <a href="#">新規登録はこちら</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="login-footer-small">
+        <p>&copy; KIKAGAKU 2025 (Mockup), All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('login-form').addEventListener('submit', function(e) {
+            e.preventDefault(); // フォームの送信を一旦停止（モックアップのため）
+            alert('ログイン処理をシミュレートします。成功としてトップページに戻ります。');
+            window.location.href = 'index.html'; // 成功としてトップページにリダイレクト
+        });
+    </script>
+</body>
+</html>

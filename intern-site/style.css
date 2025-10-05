@@ -1,0 +1,385 @@
+/* リセットCSSと共通スタイル */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f7f7f7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ヘッダーのスタイル */
+.main-header {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 15px 0;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    color: #007bff;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.nav-menu ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-menu a {
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #0056b3;
+}
+
+.btn-login {
+    border: 1px solid #007bff;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+/* 汎用ボタンのスタイル */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: #fff;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* ヒーローセクション（メインビジュアル） */
+.hero-section {
+    background-color: #e9f7fe;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #003c73;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* コース一覧セクション */
+.courses-section {
+    padding: 60px 0;
+}
+
+.courses-section h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #003c73;
+}
+
+.warning-text {
+    text-align: center;
+    color: orange;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* リンク付きカードのラッパー */
+.course-link-wrapper {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.course-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%; /* グリッドアイテムの高さを揃える */
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* 画像プレースホルダー */
+.course-image-placeholder {
+    width: 100%;
+    height: 200px;
+    background-color: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-weight: 700;
+    border-bottom: 1px solid #ddd;
+}
+
+.course-card h4 {
+    padding: 15px 15px 5px;
+    font-size: 20px;
+    color: #003c73;
+}
+
+.course-description {
+    padding: 0 15px 10px;
+    color: #666;
+    font-size: 14px;
+}
+
+.course-meta {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15px 15px;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+    color: #888;
+}
+
+.level {
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-weight: 700;
+}
+
+.level.basic {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+/* JavaScript機能関連のスタイル (進捗バー) */
+.progress-container {
+    width: 90%;
+    height: 8px;
+    background-color: #eee;
+    border-radius: 4px;
+    margin: 10px auto 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #28a745;
+    transition: width 0.5s ease-in-out;
+}
+
+.progress-text {
+    display: block;
+    text-align: right;
+    font-size: 12px;
+    color: #666;
+    padding: 0 15px 15px 0;
+}
+
+.course-card.completed {
+    border: 2px solid #28a745;
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.2);
+}
+
+.course-card.completed .progress-text {
+    color: #28a745;
+    font-weight: 700;
+}
+
+/* ログイン画面のスタイル */
+.login-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #e9f7fe;
+}
+
+.login-container {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-box {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-box h2 {
+    font-size: 28px;
+    color: #003c73;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+.btn-full-width {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.login-footer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.login-footer a {
+    color: #007bff;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+.login-footer-small {
+    padding: 10px 0;
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+}
+
+
+/* フッター */
+footer {
+    background-color: #333;
+    color: #f7f7f7;
+    padding: 20px 0;
+    font-size: 14px;
+    text-align: center;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links a {
+    color: #f7f7f7;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #007bff;
+}
+
+/* モバイル対応（最小限） */
+@media (max-width: 768px) {
+    .main-header .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-menu ul {
+        justify-content: center;
+    }
+
+    .hero-title {
+        font-size: 36px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
